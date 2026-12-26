@@ -7,5 +7,6 @@ Most of the commands are very intuitive, so this could be a great project for be
 
 ## **Documentation**
 The command lcd.setCursor() is used to change order of the words where (0,0) is top right.
+ 
 Most of the commands are self-explanatory where lcd.clear() clears the screen of the LCD before lyrics are shown.
  
